@@ -1,0 +1,10 @@
+node_modules/
+server/data/
+.claude/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/build/
+*.keystore
+.idea/
